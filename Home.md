@@ -6,7 +6,11 @@ This repository contains the code and KiCad files for the cocktail machine:
 
 Project currently run on an ESP32.
 
-The stepper motor pushes up on a liqour dispensor, which pours a shot.
+A shot is poured by turning the NEMA17 stepper motor with lead screw, running on an A4988 driver:
+
+![Stepper Motor with inbuilt leadscrew, and leadnut](https://rhinomc.com/wp-content/uploads/2021/10/rmcs_1019_t8_lead_screw.jpg)
+
+This causes a plate to push up on a liquor dispensor like this:
 
 ![Image of liqour dispensor](https://barproducts.com/cdn/shop/products/WMLD-4-Main_512x512.jpg?v=1627580864)
 
