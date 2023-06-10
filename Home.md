@@ -1,0 +1,33 @@
+Welcome to the CocktailMachine wiki!
+
+This repository contains the code and KiCad files for the cocktail machine:
+
+![Cocktail Machine Early Build. Made of 3D printed parts](https://github.com/robustRobot23/CocktailMachine/assets/118415634/45b26c8d-fa55-4d24-b6b9-0119df35b32b)
+
+Project currently run on an ESP32.
+
+The stepper motor pushes up on a liqour dispensor, which pours a shot.
+
+![Image of liqour dispensor](https://barproducts.com/cdn/shop/products/WMLD-4-Main_512x512.jpg?v=1627580864)
+
+
+
+
+4 12V DC diaphram pumps which pump mixer through into the cup:
+![Image of diaphram pump](https://ae01.alicdn.com/kf/HTB1rjIcXwvGK1Jjy0Fdq6yxzVXak.jpg?size=230921&height=1000&width=1000&hash=2b36c5533c04dce6602247b3dc6f4d9e)
+
+
+
+Also Features: 
+* Neopixel Ring
+* Load Cell
+* OLED Screen
+* Quadrature encoder pushbutton
+* Current Sensor
+
+Want to add in future:
+* Sound
+* Lights responding to music
+* Lemone / lime juice dispensor
+* Dedicated storage area for mixers, possibly cooling them
+* Change pumps to pump air into the mixer bottles, displacing the liquid
