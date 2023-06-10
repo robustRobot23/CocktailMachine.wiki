@@ -1,4 +1,6 @@
 Welcome to the CocktailMachine wiki!
+Creator:
+Hayden Evans
 
 This repository contains the code and KiCad files for the cocktail machine:
 
@@ -14,15 +16,21 @@ This causes a plate to push up on a liquor dispensor like this:
 
 ![Image of liqour dispensor](https://barproducts.com/cdn/shop/products/WMLD-4-Main_512x512.jpg?v=1627580864)
 
-
-
-
-4 12V DC diaphram pumps which pump mixer through into the cup:
+4 12V DC diaphram pumps a mixer into the glass:
 ![Image of diaphram pump](https://ae01.alicdn.com/kf/HTB1rjIcXwvGK1Jjy0Fdq6yxzVXak.jpg?size=230921&height=1000&width=1000&hash=2b36c5533c04dce6602247b3dc6f4d9e)
 
 
+Controlled by ESP32 on the PCB shown below:
 
-Also Features: 
+![Cocktail PCB V1](https://github.com/robustRobot23/CocktailMachine/assets/118415634/87fd8f5e-89e6-451b-bf61-8d689a72b75a)
+
+This PCB has numerous errors that have been fixed using a knife and a soldering iron including:
+* Assuming ESP32 used 5V logic leading to:
+    - voltage dividers being used for the OLED display
+    - 5V VG MOSFETS used
+* Not giving the USB cable adequate space due to 'menu select' pins
+
+Project Also Features: 
 * Neopixel Ring
 * Load Cell
 * OLED Screen
