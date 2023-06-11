@@ -34,7 +34,7 @@ Project Also Features:
 * Neopixel Ring
 * Load Cell
 * OLED Screen
-* Quadrature encoder pushbutton
+* Rotary encoder pushbutton
 * Current Sensor
 
 Want to add in future:
