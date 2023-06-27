@@ -24,7 +24,7 @@ Controlled by ESP32 on the PCB shown below:
 
 ![Cocktail PCB V1](https://github.com/robustRobot23/CocktailMachine/assets/118415634/87fd8f5e-89e6-451b-bf61-8d689a72b75a)
 
-This PCB has numerous errors that have been fixed using a knife and a soldering iron including:
+This PCB has a couple minor errors that have been fixed using a knife and a soldering iron including:
 * Assuming ESP32 used 5V logic leading to:
     - voltage dividers being used for the OLED display
     - 5V VG MOSFETS used
